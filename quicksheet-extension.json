@@ -1,0 +1,12 @@
+{
+  "name": "quicksheet-caniuse",
+  "version": "1.0.0",
+  "description": "Browser compatibility lookup for CSS, HTML, and JS features via caniuse.com data",
+  "author": "Deskworks",
+  "prefix": "caniuse",
+  "entry": "dotnet run --project quicksheet-caniuse.csproj",
+  "params": ["feature or keyword"],
+  "width": 1,
+  "height": 12,
+  "refreshSeconds": 3600
+}
